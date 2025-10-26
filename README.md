@@ -6,16 +6,19 @@ A comprehensive Rust learning resource that demonstrates core programming concep
 
 This codebase covers essential Rust concepts through 10 comprehensive chapters:
 
-1. **Basics** - Variables, data types, functions, control flow, basic I/O
-2. **Ownership** - Ownership rules, move semantics, stack vs heap allocation
-3. **Borrowing** - References, mutable/immutable borrowing, borrowing rules
-4. **Lifetimes** - Lifetime annotations, elision rules, static lifetimes
-5. **Structs & Enums** - Custom data types, methods, pattern matching, Option/Result
-6. **Traits** - Trait definitions, implementations, bounds, dynamic dispatch
-7. **Error Handling** - Result/Option types, error propagation, custom errors
-8. **Collections** - Vec, HashMap, String, iterators, functional programming
-9. **Generics** - Generic programming, type parameters, advanced constraints
-10. **Advanced Topics** - Closures, smart pointers, concurrency, unsafe Rust, macros
+| Chapter | Topic | Key Concepts | Difficulty |
+|---------|-------|--------------|------------|
+| 1 | Basics | Variables, types, functions, control flow | Beginner |
+| 2 | Ownership | Memory management, move semantics | Intermediate |
+| 3 | Borrowing | References, borrowing rules | Intermediate |
+| 4 | Lifetimes | Lifetime annotations, advanced references | Advanced |
+| 5 | Structs & Enums | Custom types, pattern matching | Intermediate |
+| 6 | Traits | Polymorphism, trait bounds | Intermediate |
+| 7 | Error Handling | Result/Option, error propagation | Intermediate |
+| 8 | Collections | Data structures, functional programming | Intermediate |
+| 9 | Generics | Generic programming, type parameters | Advanced |
+| 10 | Advanced | Closures, smart pointers, concurrency | Advanced |
+
 
 ## 🚀 Quick Start
 
@@ -178,20 +181,6 @@ Happy learning! 🦀
 - **Memory Safety**: Comprehensive coverage of Rust's safety guarantees
 - **Concurrency**: Safe parallel programming patterns and primitives
 
-## 📊 Chapter Overview
-
-| Chapter | Topic | Key Concepts | Difficulty |
-|---------|-------|--------------|------------|
-| 1 | Basics | Variables, types, functions, control flow | Beginner |
-| 2 | Ownership | Memory management, move semantics | Intermediate |
-| 3 | Borrowing | References, borrowing rules | Intermediate |
-| 4 | Lifetimes | Lifetime annotations, advanced references | Advanced |
-| 5 | Structs & Enums | Custom types, pattern matching | Intermediate |
-| 6 | Traits | Polymorphism, trait bounds | Intermediate |
-| 7 | Error Handling | Result/Option, error propagation | Intermediate |
-| 8 | Collections | Data structures, functional programming | Intermediate |
-| 9 | Generics | Generic programming, type parameters | Advanced |
-| 10 | Advanced | Closures, smart pointers, concurrency | Advanced |
 
 ## 🔍 Code Quality Features
 
@@ -201,22 +190,7 @@ Happy learning! 🦀
 - **Performance Awareness**: Shows efficient Rust programming patterns
 - **Safety First**: Emphasizes Rust's memory safety guarantees
 
-## 🚀 Getting Started Quickly
-
-```bash
-# Clone and run immediately
-git clone <repository-url>
-cd rust-learning-codebase
-cargo run
-
-# Or run a specific chapter
-cargo run --example chapter01_basics
-
-# Build everything
-cargo build --release
-```
-## 
-🏗️ Architecture and System Design
+## 🏗️ Architecture and System Design
 
 This section provides detailed technical diagrams explaining how the Rust Learning Codebase is structured and operates.
 
