@@ -158,8 +158,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ---
 
 Happy learning! 🦀
-## 
-🎓 What Makes This Learning Resource Special
+## 🎓 What Makes This Learning Resource Special
 
 ### Comprehensive Coverage
 - **Complete Rust Journey**: From basic syntax to advanced features like unsafe code and macros
@@ -190,7 +189,7 @@ Happy learning! 🦀
 - **Performance Awareness**: Shows efficient Rust programming patterns
 - **Safety First**: Emphasizes Rust's memory safety guarantees
 
-## 🏗️ Architecture and System Design
+# 🏗️ Architecture and System Design
 
 This section provides detailed technical diagrams explaining how the Rust Learning Codebase is structured and operates.
 
